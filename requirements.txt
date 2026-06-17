@@ -1,0 +1,8 @@
+pystray>=0.19.5
+Pillow>=10.0.0
+winotify>=1.1.0
+pywin32>=306
+python-dotenv>=1.0.0
+tkinter  # usually built-in
+pywin32
+winservice
